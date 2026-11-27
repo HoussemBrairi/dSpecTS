@@ -1,0 +1,12 @@
+bibentry(
+  bibtype = "Article",
+  title   = "Distance Spectrum for Time Series: A Fourier Analysis of Auto-Distance Covariance",
+  author  = c(
+    person(given = "Houssem Eddine", family = "Brairi"),
+    person(given = "Tarek", family = "Medkour")
+  ),
+  journal = "Journal of Time Series Analysis",
+  year    = "2026",
+  doi     = "10.1111/jtsa.70095",
+  header  = "To cite dSpecTS in publications, please use:"
+)

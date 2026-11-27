@@ -1,0 +1,29 @@
+Package: dSpecTS
+Title: Distance Spectrum Analysis for Time Series
+Version: 0.1.0
+Authors@R: c(
+    person(
+      given = "Houssem Eddine",
+      family = "Brairi",
+      email = "houssam.brairi@ensia.edu.dz",
+      role = c("aut", "cre")
+    ),
+    person(
+      given = "Tarek",
+      family = "Medkour",
+      email = "tarek.medkour@ensia.edu.dz",
+      role = "aut"
+    )
+  )
+Description: Computes nonparametric lag-window distance spectrum estimators for
+    time series based on the Fourier transform of the squared auto-distance
+    covariance function using 'dCovTS'. Supports both biased V-statistic and
+    unbiased U-statistic formulations along with standard lag windows.
+URL: https://github.com/HoussemBrairi/dSpecTS
+BugReports: https://github.com/HoussemBrairi/dSpecTS/issues
+License: GPL (>= 3)
+Encoding: UTF-8
+Imports:
+    dCovTS,
+    graphics
+Config/roxygen2/version: 8.1.1

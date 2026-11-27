@@ -41,11 +41,6 @@ print(fit)
 * **Estimator variants (`bias`):** Supports both the biased V-statistic (`bias = TRUE`) and unbiased U-statistic (`bias = FALSE`) auto-distance covariance formulations.
 * **S3 workflow:** Returns an object of class `"dspec"` with dedicated `print()` and `plot()` methods.
 
-## Roadmap
-
-Upcoming releases will extend `dSpecTS` with:
-* Frequency-domain hypothesis tests and confidence bands for serial dependence.
-* Cross-distance spectra and spectral matrices for multivariate time series.
 
 ## Citation
 

@@ -53,6 +53,7 @@ If you use `dSpecTS` in your research, please cite:
   author  = {Brairi, Houssem Eddine and Medkour, Tarek},
   title   = {Distance Spectrum for Time Series: A Fourier Analysis of Auto-Distance Covariance},
   journal = {Journal of Time Series Analysis},
-  year    = {2026}
+  year    = {2026},
+  DOI     = 10.1111/jtsa.70095
 }
 ```
